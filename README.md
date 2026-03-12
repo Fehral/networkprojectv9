@@ -18,7 +18,7 @@ Techniques and technologies used:
    * port security
    * encryption and hashing algorithms (specifically, AES encryption and SHA hashing)
    * access control lists
-   * port/network address translation
+   * NAT/PAT
    * route summarization
    * redundant design
    * configuring default routes
