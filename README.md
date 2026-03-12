@@ -9,6 +9,7 @@ Techniques and technologies used:
    * static addressing
    * subnetting
    * routing protocols (RIP and OSPF)
+   * SSH
    * VoIP and dial-peering
    * IPSec VPN tunneling
    * DNS
