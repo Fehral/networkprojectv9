@@ -15,6 +15,7 @@ Techniques and technologies used:
    * IPSec VPN tunneling
    * DNS
    * DHCP
+   * port security
    * encryption and hashing algorithms (specifically, AES encryption and SHA hashing)
    * access control lists
    * port/network address translation
